@@ -1,0 +1,12 @@
+# Ignore Python virtual environment
+env_name/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# VSCode config (optional)
+.vscode/
+
+# Node modules (if any inside frontend)
+frontend/node_modules/
